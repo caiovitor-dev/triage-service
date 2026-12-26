@@ -2,12 +2,12 @@ package br.com.caiovitor.triage_service.dto;
 
 import jakarta.validation.constraints.NotBlank;
 
-public record LoginDTO(
+public record LoginRequestDTO(
 
-        @NotBlank(message = "")
+        @NotBlank(message = "cannot be blank")
         String email,
 
-        @NotBlank(message = "")
+        @NotBlank(message = "cannot be blank")
         String password
 ){
 }
